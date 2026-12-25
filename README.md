@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Tylan “Chowderr” Miller: Your Favorite Senpaii. Teaching tech: automations, agents and everything in between." width="100%">
+<img src="assets/banner.png" alt="Tylan “Chowderr” Miller: automations, AI agents and everything in between. Workshops, talks, Claude Code LA, chowderr.dev." width="100%">
 
 <a href="https://github.com/hamchowderr?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/hamchowderr?affiliations=OWNER&style=flat-square&label=total%20stars&labelColor=0F1115&color=D6B88C" alt="Total stars across my repos" height="22"></a>&nbsp;
 <a href="https://github.com/hamchowderr/mastra-chat-kit"><img src="https://img.shields.io/github/stars/hamchowderr/mastra-chat-kit?style=flat-square&label=mastra-chat-kit&labelColor=0F1115&color=4D4F53" alt="mastra-chat-kit stars" height="22"></a>&nbsp;
