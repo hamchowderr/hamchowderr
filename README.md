@@ -38,11 +38,7 @@ I've been automating since IFTTT launched in 2010. I run Claude Code LA, a Los A
 ## Latest videos
 
 <!-- YOUTUBE-LIST:START -->
-- [Day 13 of Claude Code: Social Media Dashboard with GoHighLevel](https://www.youtube.com/watch?v=f00ow3VY90U)
-- [Day 14 of Claude Code: Obsidian as Your Dev Workflow](https://www.youtube.com/watch?v=Ov43HlN3V3M)
-- [Day 9 of Claude Code: Voice AI Agents with VAPI](https://www.youtube.com/watch?v=TN2XRyo2zU4)
-- [Day 12 of Claude Code: Notion API Integration](https://www.youtube.com/watch?v=igg4hxWCA8o)
-- [Day 10 of Claude Code: Real-Time Voice with LiveKit](https://www.youtube.com/watch?v=O_spXJGLbIk)
+- [Tylan Miller&#39;s Live broadcast](https://www.youtube.com/watch?v=nerhmczzWRE)
 <!-- YOUTUBE-LIST:END -->
 
 The channel is [youtube.com/@hamchowderr](https://youtube.com/@hamchowderr).
