@@ -19,3 +19,4 @@ jobs:
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZsI4fcacnxSE-RhluCnCA"
           max_post_count: 5
           commit_message: "chore: update latest videos"
+          item_exec: "if (/^day \\d+/i.test(post.title.trim())) post = null"
